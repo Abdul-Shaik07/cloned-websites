@@ -211,22 +211,23 @@ section .container-fluid .third-section {
     padding: 15px;
 } 
 
-.section-body .container .row h3 {
-    margin: 1rem 0;
+.section-body .container h3{
+    margin-top: 1rem;
 }
 
-.section-body .card-items {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 10px 0;
-}
 
+
+.section-body .join-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.4rem;
+    padding: 1rem 0;
+}
 
 .section-body .first-card, .section-body .second-card, .section-body .third-card, .section-body .fourth-card {
     background: linear-gradient(135deg, #2e3ca260, #131115);
     color: #fff;
-    padding: 4px 20px;
+    padding: 10px;
     border-radius: 15px;
     cursor: pointer;
 
@@ -256,19 +257,8 @@ section .container-fluid .third-section {
 
 
 .section-footer .container .accordion .accordion-item {
-
-    /* border: transparent;
-    outline: none; */
-
-    
-}
-
-.accordion-item {
-    border: none !important;
+    border: none;
     margin: 10px;
-    outline: none !important;
-    box-shadow: none !important;
-
 }
 
 .question {
@@ -279,7 +269,7 @@ section .container-fluid .third-section {
 
 .accordion-header .question, .answer {
 
-    background-color: rgba(12, 3, 3, 0.878);
+    background-color: #000000f0;
     color: #fff;
     padding: 20px;
     border: none !important;
